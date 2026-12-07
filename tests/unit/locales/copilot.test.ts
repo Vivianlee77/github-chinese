@@ -2364,6 +2364,17 @@ describe('copilot 繁体词条（zh-TW）', () => {
   }
 
   it.each([
+    ['Cost / 1M tokens', '費用 / 100 萬個詞元'],
+    ['Session token usage', '工作階段詞元使用量'],
+    ['1 token', '1 個詞元'],
+    ['1,234 tokens', '1,234 個詞元'],
+    ['Conversation compacted, removing 12k tokens.', '對話已壓縮，移除了 12k 個詞元。'],
+    ['Conversation compacted, removing 1 token and 2 messages.', '對話已壓縮，移除了 1 個詞元和 2 則訊息。']
+  ])('模型用量：%s → %s', (input, expected) => {
+    expect(translateTW(input)).toBe(expected)
+  })
+
+  it.each([
     ['Communication', '溝通'],
     ['Code preferences', '程式碼偏好設定'],
     ['Issue API', '議題 API'],

@@ -114,7 +114,7 @@ function summaryHead(head: string): string {
 function removedParts(removed: string): string {
   return removed
     .split(' and ')
-    .map(part => part.replace(/^([\d.,]+[kKmM]?) tokens?$/, '$1 個權杖').replace(/^([\d.,]+[kKmM]?) messages?$/, '$1 則訊息'))
+    .map(part => part.replace(/^([\d.,]+[kKmM]?) tokens?$/, '$1 個詞元').replace(/^([\d.,]+[kKmM]?) messages?$/, '$1 則訊息'))
     .join('和 ')
 }
 

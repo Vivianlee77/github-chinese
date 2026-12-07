@@ -240,7 +240,8 @@ GitHub App、OAuth app → GitHub 應用程式、OAuth 應用程式。现有繁�
 | recovery codes | 復原碼 | 微软繁中。Download recovery codes → 下載復原碼 |
 | SSH key / GPG key / deploy key | SSH 金鑰 / GPG 金鑰 / 部署金鑰 | SSH and GPG keys → SSH 和 GPG 金鑰；New SSH key → 新增 SSH 金鑰；Add deploy key → 新增部署金鑰；Allow write access → 允許寫入權限；signing key → 簽署金鑰；signature → 簽章 |
 | vigilant mode / verified | 警戒模式 / 已驗證 | Partially verified → 部分驗證；Unverified → 未驗證 |
-| personal access token / fine-grained | 個人存取權杖 / 精細 | iThome 個人存取權杖 5、「精細度存取權杖」3；權杖 65 / 令牌 19；VS Code 繁中「權杖」75。改（现有繁体表「細粒度」偏学术）。Fine-grained tokens → 精細權杖；Tokens (classic) → 權杖（傳統）；token → 權杖（含 OAuth token、模型用量的 token）：N tokens → N 個權杖，input / output tokens → 輸入 / 輸出權杖。经典令牌列表的作用域代码显示为说明、以顿号分隔（admin:enterprise, admin:gpg_key → 完全控制企業、完全控制使用者公開 GPG 金鑰），新建、编辑表单里的代码不译 |
+| personal access token / fine-grained | 個人存取權杖 / 精細 | iThome 個人存取權杖 5、「精細度存取權杖」3；權杖 65 / 令牌 19；VS Code 繁中「權杖」75。改（现有繁体表「細粒度」偏学术）。Fine-grained tokens → 精細權杖；Tokens (classic) → 權杖（傳統）；驗證憑證（含 OAuth token）→ 權杖，N tokens → N 個權杖。经典令牌列表的作用域代码显示为说明、以顿号分隔（admin:enterprise, admin:gpg_key → 完全控制企業、完全控制使用者公開 GPG 金鑰），新建、编辑表单里的代码不译 |
+| model token / input tokens / output tokens | 詞元 / 輸入詞元 / 輸出詞元 | 模型用量與費用的計量單位。N tokens → N 個詞元。參考 [Google Gemini 繁中使用限制](https://support.google.com/gemini/answer/16275805?hl=zh-TW) |
 | ruleset / branch protection rule | 規則集 / 分支保護規則 | New branch ruleset / New tag ruleset → 新增分支規則集 / 新增標記規則集；Add classic branch protection rule → 新增傳統分支保護規則；Branch name pattern → 分支名稱模式；protected branch → 受保護的分支；classic → 傳統 |
 | enforce | 強制執行 | Enforcement status → 強制執行狀態；Enforce HTTPS → 強制使用 HTTPS |
 | app / integration | 應用程式 / 整合 | 改（现有繁体表 GitHub App、OAuth App 保留），见第 3 节。GitHub App → GitHub 應用程式；OAuth app → OAuth 應用程式；Authorized OAuth Apps → 已授權的 OAuth 應用程式；Authorized GitHub Apps → 已授權的 GitHub 應用程式；Install / Configure / Suspend → 安裝 / 設定 / 暫停 |
@@ -273,7 +274,7 @@ GitHub App、OAuth app → GitHub 應用程式、OAuth 應用程式。现有繁�
 | public preview | 公開預覽 | iThome 13 次。Preview（徽章）→ 預覽；Beta → 測試版（第 3 节）；research preview → 研究預覽 |
 | agent | 代理 | iThome「AI代理」；VS Code 繁中作「代理程式」，GitHub 界面取简短的「代理」。Agents → 代理；agent session → 代理工作階段；agent mode → 代理模式；coding agent → 程式開發代理；cloud agent → 雲端代理；custom agent → 自訂代理；Copilot cloud agent / Copilot coding agent → Copilot 雲端代理 / Copilot 程式開發代理 |
 | custom instructions / prompt | 自訂指示 / 提示 | VS Code 繁中「自訂指示」「提示檔案」。repository / personal custom instructions → 儲存庫 / 個人自訂指示；prompt file → 提示檔案；system prompt → 系統提示 |
-| usage | 使用量 | VS Code 繁中、iThome「依使用量收費」。Usage → 使用量；Metered usage → 計量使用量；included usage → 包含的使用量；usage limit → 使用量上限；usage report → 使用量報告；Token usage → 權杖使用量；premium requests → 進階請求（VS Code 繁中作「進階要求」；本表 request 名词统一作「請求」） |
+| usage | 使用量 | VS Code 繁中、iThome「依使用量收費」。Usage → 使用量；Metered usage → 計量使用量；included usage → 包含的使用量；usage limit → 使用量上限；usage report → 使用量報告；模型 Token usage → 詞元使用量；premium requests → 進階請求（VS Code 繁中作「進階要求」；本表 request 名词统一作「請求」） |
 | developer | 開發人員 | 界面用「開發人員」（VS Code 繁中 39 次，Android 繁中「開發人員選項」）；iThome 新闻多写「開發者」，界面不采用。Developer settings → 開發人員設定；Developer Program → 開發人員計畫；sponsored developer → 受贊助的開發人員 |
 | keyboard shortcuts / accessibility | 鍵盤快速鍵 / 無障礙 | VS Code 繁中「鍵盤快速鍵」31 次；accessibility 取 Chromium 繁中「無障礙」（台湾政府与网页通行；微软作「協助工具」，Apple 作「輔助使用」） |
 | codespace / prebuild | 程式碼空間 / 預先建置 | 用户规定（第 3 节）。Create codespace → 建立程式碼空間；Your codespaces → 你的程式碼空間；Prebuild configuration → 預先建置設定；dev container → 開發容器 |
